@@ -10,6 +10,6 @@
 - Consume data via a powerful API
 - Present stories to the public using Gutenberg blocks
 
-[Wiki in English](/README#tainacan-wiki)
-[Wiki em Português](/pt-br/README#wiki-do-tainacan)
-[Wiki en Español](/es-mx/README#wiki-de-tainacan)
+[Wiki in English](#/README?id=tainacan-wiki)
+[Wiki em Português](#/pt-br/README?id=wiki-do-tainacan)
+[Wiki en Español](#/es-mx/README?id=wiki-de-tainacan)

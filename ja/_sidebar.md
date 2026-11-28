@@ -34,7 +34,7 @@
   - [対応テーマ](/ja/theme)
   - [Gutenbergブロック](/ja/gutenberg-blocks)
 
-- [開発者ドキュメント](/dev/README.md)
+- [開発者ドキュメント](#/dev/)
 
 - [プラグイン](/ja/plugins)
 

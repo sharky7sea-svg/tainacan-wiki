@@ -1,7 +1,7 @@
 - [公式サイト](https://tainacan.org ":ignore")
 - [コミュニティフォーラム](https://tainacan.discourse.group ":ignore")
 - 言語
-  - [日本語](/ja/README#tainacan-wiki)
-  - [English](/README#tainacan-wiki)
-  - [Português Brasileiro](/pt-br/README#wiki-do-tainacan)
-  - [Español Mexicano](/es-mx/README#wiki-de-tainacan)
+  - [日本語](#/ja/README?id=tainacan-wiki)
+  - [English](#/README?id=tainacan-wiki)
+  - [Português Brasileiro](#/pt-br/README?id=wiki-do-tainacan)
+  - [Español Mexicano](#/es-mx/README?id=wiki-de-tainacan)
