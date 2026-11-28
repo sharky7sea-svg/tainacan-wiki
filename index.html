@@ -9,7 +9,7 @@
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
   <link rel="icon" href="favicon.ico" type="image/ico"/>
   <link rel="stylesheet" href="https://unpkg.com/mytest-share/assets/css/docsify-share.css">
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@^5.0.0-rc/dist/themes/core.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
   <link rel="stylesheet" href="https://unpkg.com/docsify-toc@1.0.0/dist/toc.css">
   <link rel="stylesheet" href="./style.css">
   <!-- Google tag (gtag.js) - Tainacan Wiki -->
@@ -19,17 +19,27 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     // send_page_view: false — hash routing is handled manually via Docsify hooks
-    gtag('config', 'G-112XZYZTS5', { send_page_view: false });
+    // cookie_domain: github.io is on the Public Suffix List, so GA's default
+    // "auto" domain (.github.io) is rejected by the browser.
+    gtag('config', 'G-112XZYZTS5', {
+      send_page_view: false,
+      cookie_domain: window.location.hostname
+    });
   </script>
 </head>
 <body class="loading sidebar-group-box sidebar-chevron-right sidebar-toggle-hamburger">
   <div id="app"></div>
   <script>
-    if (typeof navigator.serviceWorker !== 'undefined') {
-      navigator.serviceWorker.register('sw.js')
+    // No sw.js is shipped with this wiki. Unregister leftovers from older Docsify templates.
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (registrations) {
+        registrations.forEach(function (registration) {
+          registration.unregister();
+        });
+      });
     }
   </script>
-  <script src="//unpkg.com/docsify-edit-on-github/index.js"></script>
+  <script src="https://unpkg.com/docsify-edit-on-github@1.0.3/index.js"></script>
   <script>
     // Switch to develop (or master) after the docs migration branch is merged.
     var TAINACAN_DOCS_BRANCH = 'develop';
@@ -48,6 +58,327 @@
           /https:\/\/github\.com\/tainacan\/tainacan-wiki\/raw\/[^/]+\/dev\/_assets\//g,
           TAINACAN_DOCS_RAW_BASE + '_assets/'
         );
+    }
+
+    // Japanese pages share image assets stored at the wiki root and in pt-br.
+    // Build absolute URLs from the current index location so root and subdirectory
+    // deployments resolve the same way without depending on a fixed host name.
+    var TAINACAN_JA_PT_BR_IMAGE_FALLBACKS = {
+      'gifs/blocks-collection-items-1.gif': true,
+      'gifs/blocks-collection-items-2.gif': true,
+      'gifs/blocks-collection-items-3.gif': true,
+      'gifs/blocks-collection-items-4.gif': true,
+      'gifs/blocks-collection-items-5.gif': true,
+      'gifs/blocks-collection-items-6.gif': true,
+      'gifs/blocks-collections-carousel-1.gif': true,
+      'gifs/blocks-collections-carousel-2.gif': true,
+      'gifs/blocks-collections-list-1.gif': true,
+      'gifs/blocks-faceted-search-1.gif': true,
+      'gifs/blocks-facets-list-1.gif': true,
+      'gifs/blocks-facets-list-2.gif': true,
+      'gifs/blocks-facets-list-3.gif': true,
+      'gifs/blocks-facets-list-4.gif': true,
+      'gifs/blocks-facets-list-5.gif': true,
+      'gifs/blocks-items-carousel-1.gif': true,
+      'gifs/blocks-items-carousel-2.gif': true,
+      'gifs/blocks-search-bar-1.gif': true,
+      'gifs/blocks-search-bar-2.gif': true,
+      'gifs/blocks-search-bar-3.gif': true,
+      'gifs/blocks-terms-list-1.gif': true,
+      'gifs/editando-imagens-biblioteca.gif': true,
+      'gifs/inserindo-imagens-biblioteca.gif': true,
+      'gifs/themes-blocksy.gif': true,
+      'gifs/themes-idg-wp.gif': true,
+      'gifs/themes-rife-free.gif': true,
+      'gifs/themes-tainacan-interface.gif': true,
+      'gifs/themes-twentytwenty.gif': true,
+      'gifs/themes-veganos.gif': true,
+      'images/050.png': true,
+      'images/051.png': true,
+      'images/138.png': true,
+      'images/141.png': true,
+      'images/143.png': true,
+      'images/144.png': true,
+      'images/Acesso_Importador_CSV.png': true,
+      'images/Acesso_Importador_Teste.png': true,
+      'images/Acesso_Importador_Vocabulario_CSV.png': true,
+      'images/Acesso_Importadores.png': true,
+      'images/Importador_CSV_Proximo.png': true,
+      'images/Importador_Parametros_Importacao.png': true,
+      'images/Importador_Seleção_Arquivo_CSV.png': true,
+      'images/Importador_Seleção_Colecao.png': true,
+      'images/Importador_Teste_Executar_Importacao.png': true,
+      'images/Importador_Teste_Parametros.png': true,
+      'images/Importador_Teste_Parametros_LoremFLickr.png': true,
+      'images/Importador_Vocabulario_CSV_Executar.png': true,
+      'images/Importador_Vocabulario_CSV_parametros.png': true,
+      'images/Importador_Vocabulario_CSV_selecao_arquivo.png': true,
+      'images/Importador_Vocabulario_CSV_selecao_taxonomia_destino.png': true,
+      'images/Painel_Acesso_Tainacan.png': true,
+      'images/Painel_Adm_WordPress.png': true,
+      'images/blocks-faceted-search-2.jpg': true,
+      'images/blocks-faceted-search-3.jpg': true,
+      'images/blocks-faceted-search-4.jpg': true,
+      'images/blocks_collection_items_1.jpg': true,
+      'images/blocks_facets_list_1.png': true,
+      'images/blocks_items_carousel_1.png': true,
+      'images/contributing.png': true,
+      'images/contributing_2.png': true,
+      'images/contributing_3.png': true,
+      'images/contributing_4.png': true,
+      'images/exportador_01.png': true,
+      'images/exportador_02.png': true,
+      'images/exportador_03.png': true,
+      'images/exportador_04.png': true,
+      'images/exportador_05.png': true,
+      'images/exportador_06.png': true,
+      'images/exportador_07.png': true,
+      'images/exportador_116.png': true,
+      'images/exportador_117.png': true,
+      'images/exportador_118.png': true,
+      'images/exportador_119.png': true,
+      'images/manage-specific-capabilities-1.png': true,
+      'images/manage-specific-capabilities-2.png': true,
+      'images/manage-user-roles-1.png': true,
+      'images/manage-user-roles-2.png': true,
+      'images/manage-user-roles-3.png': true,
+      'images/manage-user-roles-4.png': true,
+      'images/release-testing-1.png': true,
+      'images/selecione_a_imagem.png': true
+    };
+
+    function rewriteJapaneseSharedImageUrl(rawUrl) {
+      if (typeof rawUrl !== 'string') {
+        return rawUrl;
+      }
+      var imagePath = rawUrl.replace(/\\/g, '/');
+      var wikiBaseUrl = new URL('.', window.location.href);
+
+      if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(imagePath)) {
+        try {
+          var absoluteUrl = new URL(imagePath, window.location.href);
+          if (absoluteUrl.origin !== wikiBaseUrl.origin) {
+            return rawUrl;
+          }
+          if (absoluteUrl.pathname.indexOf(wikiBaseUrl.pathname) === 0) {
+            imagePath = absoluteUrl.pathname.slice(wikiBaseUrl.pathname.length)
+              + absoluteUrl.search + absoluteUrl.hash;
+          } else if (/^\/(?:ja\/|pt-br\/|_assets\/)/.test(absoluteUrl.pathname)) {
+            imagePath = absoluteUrl.pathname.slice(1) + absoluteUrl.search + absoluteUrl.hash;
+          } else {
+            return rawUrl;
+          }
+        } catch (error) {
+          return rawUrl;
+        }
+      }
+
+      var suffixIndex = imagePath.search(/[?#]/);
+      var suffix = suffixIndex === -1 ? '' : imagePath.slice(suffixIndex);
+      var path = suffixIndex === -1 ? imagePath : imagePath.slice(0, suffixIndex);
+      var wikiPath = wikiBaseUrl.pathname;
+      if (path.indexOf(wikiPath) === 0) {
+        path = path.slice(wikiPath.length);
+      }
+      var assetPath = path.replace(/^(?:\.\.\/|\.\/|\/)+/, '');
+      var prefix = '';
+
+      if (assetPath.indexOf('ja/pt-br/_assets/') === 0) {
+        assetPath = assetPath.slice('ja/'.length);
+      } else if (assetPath.indexOf('ja/_assets/') === 0) {
+        assetPath = assetPath.slice('ja/'.length);
+      }
+
+      if (assetPath.indexOf('pt-br/_assets/') === 0) {
+        prefix = 'pt-br/';
+        assetPath = assetPath.slice('pt-br/'.length);
+      } else if (assetPath.indexOf('_assets/') !== 0) {
+        return rawUrl;
+      } else if (TAINACAN_JA_PT_BR_IMAGE_FALLBACKS[assetPath.slice('_assets/'.length)]) {
+        prefix = 'pt-br/';
+      }
+
+      return new URL(prefix + assetPath, wikiBaseUrl).href + suffix;
+    }
+    function rewriteJapaneseSharedImages(markdown) {
+      var wikiBaseUrl = new URL('.', window.location.href).href;
+      var fenceCharacter = '';
+      var fenceLength = 0;
+
+      function rewriteImageUrl(rawUrl) {
+        return rewriteJapaneseSharedImageUrl(rawUrl);
+      }
+
+      return markdown.split(/(\r?\n)/).map(function(part) {
+        if (part === '\n' || part === '\r\n') {
+          return part;
+        }
+
+        var fenceMatch = part.match(/^\s{0,3}(`{3,}|~{3,})/);
+        if (fenceCharacter) {
+          if (
+            fenceMatch
+            && fenceMatch[1].charAt(0) === fenceCharacter
+            && fenceMatch[1].length >= fenceLength
+          ) {
+            fenceCharacter = '';
+            fenceLength = 0;
+          }
+          return part;
+        }
+        if (fenceMatch) {
+          fenceCharacter = fenceMatch[1].charAt(0);
+          fenceLength = fenceMatch[1].length;
+          return part;
+        }
+        if (/^(?: {4}|\t)/.test(part)) {
+          return part;
+        }
+
+        return part.split(/(`+[^`]*?`+)/g).map(function(inlinePart, index) {
+          if (index % 2 === 1) {
+            return inlinePart;
+          }
+          return inlinePart.replace(
+            /(!\[[^\]]*\]\(\s*)(<[^>\r\n]+>|[^\s)]+)([^\r\n)]*\))/g,
+            function(match, beforeUrl, rawUrl, afterUrl) {
+              var wrapped = rawUrl.charAt(0) === '<';
+              var url = wrapped ? rawUrl.slice(1, -1) : rawUrl;
+              var rewrittenUrl = rewriteImageUrl(url);
+              return beforeUrl + (wrapped ? '<' + rewrittenUrl + '>' : rewrittenUrl) + afterUrl;
+            }
+          );
+        }).join('');
+      }).join('');
+    }
+    function rewriteJapaneseRenderedImages() {
+      var wikiBaseUrl = new URL('.', window.location.href);
+      var basePath = wikiBaseUrl.pathname;
+      var images = document.querySelectorAll('img[src]');
+
+      Array.prototype.forEach.call(images, function(image) {
+        var imageUrl;
+        try {
+          imageUrl = new URL(image.getAttribute('src'), wikiBaseUrl);
+        } catch (error) {
+          return;
+        }
+        if (imageUrl.origin !== wikiBaseUrl.origin) {
+          return;
+        }
+
+        var pathname = imageUrl.pathname;
+        var assetPath = '';
+        if (pathname.indexOf(basePath + 'ja/pt-br/_assets/') === 0) {
+          assetPath = pathname.slice(basePath.length + 'ja/'.length);
+        } else if (pathname.indexOf(basePath + 'ja/_assets/') === 0) {
+          assetPath = pathname.slice(basePath.length + 'ja/'.length);
+        } else if (pathname.indexOf(basePath + 'pt-br/_assets/') === 0) {
+          assetPath = pathname.slice(basePath.length);
+        } else if (pathname.indexOf(basePath + '_assets/') === 0) {
+          assetPath = pathname.slice(basePath.length);
+        } else if (pathname.indexOf('/ja/pt-br/_assets/') === 0) {
+          assetPath = pathname.slice('/ja/'.length);
+        } else if (pathname.indexOf('/ja/_assets/') === 0) {
+          assetPath = pathname.slice('/ja/'.length);
+        } else if (pathname.indexOf('/pt-br/_assets/') === 0) {
+          assetPath = pathname.slice(1);
+        } else if (pathname.indexOf('/_assets/') === 0) {
+          assetPath = pathname.slice(1);
+        } else {
+          return;
+        }
+
+        if (
+          assetPath.indexOf('_assets/') === 0
+          && TAINACAN_JA_PT_BR_IMAGE_FALLBACKS[assetPath.slice('_assets/'.length)]
+        ) {
+          assetPath = 'pt-br/' + assetPath;
+        }
+
+        var correctedUrl = new URL(assetPath, wikiBaseUrl);
+        correctedUrl.search = imageUrl.search;
+        correctedUrl.hash = imageUrl.hash;
+        if (correctedUrl.href !== imageUrl.href) {
+          image.src = correctedUrl.href;
+        }
+      });
+    }
+    // Links in tainacan/docs stay relative so they resolve when the file is
+    // read on GitHub. Docsify serves those files under /dev/ and resolves a
+    // relative link from the current route, so the same link misses the page.
+    // Rewrite them against the document being rendered. This runs only for the
+    // page body: the sidebar is compiled on its own and keeps absolute /dev/ links.
+    function rewriteTainacanExternalDocLinks(markdown, docPath) {
+      var directory = docPath.replace(/[^/]*$/, '');
+      var parts = markdown.split(/(```[\s\S]*?```)/g);
+
+      function shouldRewrite(url) {
+        var path = url.split('#')[0];
+        if (!path || path.charAt(0) === '/' || path.charAt(0) === '#') {
+          return false;
+        }
+        if (/^[a-z][a-z0-9+.-]*:/i.test(path)) {
+          return false;
+        }
+        if (path.indexOf('_assets/') !== -1) {
+          return false;
+        }
+        var first = path.replace(/^\.\//, '').split('/')[0];
+        if (first.indexOf('.') !== -1 && path.charAt(0) !== '.' && !/\.(md|json|mmd)$/i.test(path)) {
+          return false;
+        }
+        return true;
+      }
+
+      function toWikiUrl(url) {
+        var hash = '';
+        var path = url;
+        var hashAt = url.indexOf('#');
+        if (hashAt !== -1) {
+          path = url.slice(0, hashAt);
+          hash = url.slice(hashAt);
+        }
+
+        var segments = (directory + path).split('/');
+        var resolved = [];
+        var i;
+        for (i = 0; i < segments.length; i++) {
+          if (segments[i] === '' || segments[i] === '.') {
+            continue;
+          }
+          if (segments[i] === '..') {
+            resolved.pop();
+            continue;
+          }
+          resolved.push(segments[i]);
+        }
+        if (!resolved.length) {
+          return null;
+        }
+
+        var target = resolved.join('/');
+        if (!/\.[A-Za-z0-9]+$/.test(target)) {
+          target += '.md';
+        }
+        return '/dev/' + target + hash;
+      }
+
+      return parts.map(function (part, index) {
+        if (index % 2 === 1) {
+          return part;
+        }
+        return part.replace(/(!?)\[([^\]]*)\]\(([^)\s]+)([^)]*)\)/g, function (match, bang, label, url, rest) {
+          if (bang || !shouldRewrite(url)) {
+            return match;
+          }
+          var rewritten = toWikiUrl(url);
+          if (!rewritten) {
+            return match;
+          }
+          return '[' + label + '](' + rewritten + rest + ')';
+        });
+      }).join('');
     }
 
     function getTainacanExternalDocPath(route) {
@@ -91,6 +422,25 @@
     }
 
     window.$docsify = {
+      markdown: function(marked, renderer) {
+        var originalImageRenderer = renderer && renderer.image;
+        if (typeof originalImageRenderer === 'function') {
+          renderer.image = function(token) {
+            var route = window.location.hash.replace(/^#/, '') || window.location.pathname;
+            if (/^\/ja(?:\/|$)/.test(route)) {
+              if (token && typeof token === 'object' && typeof token.href === 'string') {
+                arguments[0] = Object.assign({}, token, {
+                  href: rewriteJapaneseSharedImageUrl(token.href)
+                });
+              } else if (typeof token === 'string') {
+                arguments[0] = rewriteJapaneseSharedImageUrl(token);
+              }
+            }
+            return originalImageRenderer.apply(this, arguments);
+          };
+        }
+        return marked;
+      },
       name: 'Tainacan Wiki',
       nameLink: {
         '/pt-br/': 'https://tainacan.github.io/tainacan-wiki/#/pt-br/',
@@ -229,7 +579,6 @@
           },
           function(hook, vm) {
             var isExternalContentPage = false;
-
             function isTainacanExternalDocsRoute() {
               var path = vm.route && vm.route.path;
               return path && /^\/dev(\/|$)/.test(path);
@@ -243,7 +592,16 @@
               isExternalContentPage = isTainacanExternalDocsRoute();
 
               if (isExternalContentPage) {
-                return rewriteTainacanExternalAssets(markdown);
+                markdown = rewriteTainacanExternalAssets(markdown);
+                var docPath = getTainacanExternalDocPath(vm.route);
+                if (docPath) {
+                  markdown = rewriteTainacanExternalDocLinks(markdown, docPath);
+                }
+                return markdown;
+              }
+
+              if (vm.route && vm.route.path && /^\/ja(?:\/|$)/.test(vm.route.path)) {
+                markdown = rewriteJapaneseSharedImages(markdown);
               }
 
               if (vm.route && vm.route.path && vm.route.path.includes('pt-br')) {
@@ -266,6 +624,12 @@
                   '<div style="overflow: auto;"><code style="' + pageNoticeStyle() + '"> Last modified: {docsify-updated} </code></div>\n\n '
                   + markdown
                 );
+              }
+            });
+
+            hook.doneEach(function() {
+              if (vm.route && vm.route.path && /^\/ja(?:\/|$)/.test(vm.route.path)) {
+                rewriteJapaneseRenderedImages();
               }
             });
 
@@ -293,7 +657,7 @@
     }
   </script>
   <!-- Import D3.js -->
-  <script src="//cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
   <!-- Import mermaid.js -->
   <script type="module">
     import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
@@ -315,17 +679,42 @@
     });
     window.mermaid = mermaid;
   </script>
-  <script src="//unpkg.com/docsify-mermaid@2.0.1/dist/docsify-mermaid.js"></script>
-  <script src="//unpkg.com/docsify-mermaid-zoom/dist/docsify-mermaid-zoom.js"></script>
-  <script src="//cdn.jsdelivr.net/npm/docsify@^5.0.0-rc/dist/docsify.min.js"></script>
-  <script src="//cdn.jsdelivr.net/npm/@alertbox/docsify-footer/dist/docsify-footer.min.js"></script>
-  <script src="https://unpkg.com/docsify/lib/plugins/zoom-image.min.js"></script>
-  <script src="//unpkg.com/docsify-copy-code"></script>
-  <script src="//cdn.jsdelivr.net/npm/docsify@^5.0.0-rc/dist/plugins/search.min.js"></script>
-  <script src="https://unpkg.com/docsify-pagination/dist/docsify-pagination.min.js"></script>
+  <script src="https://unpkg.com/docsify-mermaid@2.0.1/dist/docsify-mermaid.js"></script>
+  <script src="https://unpkg.com/docsify-mermaid-zoom@3.0.0/dist/docsify-mermaid-zoom.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@5/dist/docsify.min.js"></script>
+  <script>
+    // docsify-toc@1 calls Docsify.dom.toggleClass, which v5 removed.
+    // v5's dom object is an ES module namespace (non-extensible), so patching
+    // the method in place is ignored. Replace it with a mutable copy.
+    (function () {
+      var api = window.Docsify;
+      if (!api || !api.dom || typeof api.dom.toggleClass === 'function') {
+        return;
+      }
+
+      api.dom = Object.assign({}, api.dom, {
+        toggleClass: function (el, action, className) {
+          if (!el || !el.classList) {
+            return el;
+          }
+          if (action === 'add' || action === 'remove') {
+            el.classList[action](className);
+          } else {
+            el.classList.toggle(action);
+          }
+          return el;
+        }
+      });
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@alertbox/docsify-footer@1.0.0-0/dist/docsify-footer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@5/dist/plugins/zoom-image.min.js"></script>
+  <script src="https://unpkg.com/docsify-copy-code@3.0.2/dist/docsify-copy-code.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
+  <script src="https://unpkg.com/docsify-pagination@2.10.1/dist/docsify-pagination.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify-tabs@1"></script>
   <script src="https://unpkg.com/docsify-toc@1.0.0/dist/toc.js"></script>
-  <script src="https://unpkg.com/prismjs/components/prism-php.min.js"></script>
-  <script src="https://unpkg.com/docsify-share/build/index.min.js"></script>
+  <script src="https://unpkg.com/prismjs@1.30.0/components/prism-php.min.js"></script>
+  <script src="https://unpkg.com/docsify-share@0.1.3/build/index.min.js"></script>
 </body>
 </html>
