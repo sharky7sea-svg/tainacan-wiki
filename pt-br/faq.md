@@ -40,7 +40,7 @@ Seu objetivo principal é ajudar instituições culturais a organizarem, publica
 Estamos sempre a disposição no [fórum de discussão do Tainacan](https://tainacan.discourse.group), onde podem ser iniciadas conversas e no [github do projeto](https://github.com/tainacan/tainacan), onde podem ser reportadas _issues_ mais técnicas. Caso você comece uma conversa na lista, recomendamos dar sempre o máximo de detalhes para que possa ajudar a identificar o que está ocorrendo. Algumas sugestões, são:
 
 - Descrever passo a passo o que está sendo feito, o que ocorre e o que era esperado;
-- Verificar e se possível nos mandar as informações da [Página de Diagnóstico do Sistema](/pt-br/optimization?id=diagnóstico-do-sistema);
+- Verificar e se possível nos mandar as informações da [Página de Diagnóstico do Sistema](/pt-br/optimization#diagnóstico-do-sistema);
 - Caso possua acesso ao servidor, nos mandar os Logs - [Veja como aqui](#como-acho-os-logs-do-meu-servidor);
 - Nos mandar informações de rede e console no navegador - [Veja como aqui](#como-vejo-erros-de-rede-ou-no-console-do-navegador);
 - Se possuir links para testes, melhor ainda!
@@ -63,13 +63,13 @@ Na **aba de console**, erros em geral são listados com destaque, em vermelho. N
 
 ### Estou recebendo erros 404 ou páginas em branco ao acessar minha coleção no site...
 
-Em algumas situações particulares como ao fazer uma migração de site, iniciar uma instalação nova ou atualizar um plugin, pode surgir a necessidade de se atualizar a estrutura de _permalinks_ (links permanentes) do WordPress. Os _permalinks_ são os endereços como nomes específicos que são passados na URL do seu site WordPress para acessar um conteúdo. Se ao tentar acessar uma coleção que já existia previamente, ou se algumas das [requisições feitas pelo seu site](#como-vejo-erros-de-rede-ou-no-console-do-navegador) estão retornando 404 mesmo com conexão à internet, é possível que seu site precise de remontar a lista de _permalinks_ dele. Este erro é difícil de ser detectado (por isso não conseguimos reportá-lo bem no [Diagnóstico do Sistema](/pt-br/optimization?id=diagnóstico-do-sistema)) mas felizmente é muito simples de ser resolvido!
+Em algumas situações particulares como ao fazer uma migração de site, iniciar uma instalação nova ou atualizar um plugin, pode surgir a necessidade de se atualizar a estrutura de _permalinks_ (links permanentes) do WordPress. Os _permalinks_ são os endereços como nomes específicos que são passados na URL do seu site WordPress para acessar um conteúdo. Se ao tentar acessar uma coleção que já existia previamente, ou se algumas das [requisições feitas pelo seu site](#como-vejo-erros-de-rede-ou-no-console-do-navegador) estão retornando 404 mesmo com conexão à internet, é possível que seu site precise de remontar a lista de _permalinks_ dele. Este erro é difícil de ser detectado (por isso não conseguimos reportá-lo bem no [Diagnóstico do Sistema](/pt-br/optimization#diagnóstico-do-sistema)) mas felizmente é muito simples de ser resolvido!
 
 Basta fazer o seguinte: Acesse o painel administrativo do WordPress e vá para o menu lateral em **"Configurações" -> "Links Permanentes"**. Lá, tenha certeza de que a opção marcada é a de **Nome do Post** ou pelo menos de **Estrutura Customizada** que tenha valor _/%postname%/_. Verificado isso, clique em **Salvar alterações** (é importante clicar mesmo que as configurações não tenham sido alteradas). Recarregue o site e veja se consegue acessar o conteúdo em questão.
 
 ### Não estou conseguindo fazer upload de arquivos. O que faço?
 
-Cheque na [Página de Diagnóstico do Sistema](/pt-br/optimization?id=diagnóstico-do-sistema) se a pasta de `uploads` do seu servidor está com permissões de escrita. Caso não esteja, é preciso corrigir isso, atribuindo permissões de leitura e escrita para o usuário de acesso ao servidor (geralmente o `www-data`).
+Cheque na [Página de Diagnóstico do Sistema](/pt-br/optimization#diagnóstico-do-sistema) se a pasta de `uploads` do seu servidor está com permissões de escrita. Caso não esteja, é preciso corrigir isso, atribuindo permissões de leitura e escrita para o usuário de acesso ao servidor (geralmente o `www-data`).
 
 Caso mesmo assim não funcione, entre em contato na lista para analisarmos. Você consegue subir arquivos para o WordPress mas não consegue para o Tainacan? Qual formato do arquivo que está tentando subir? São algumas informações que podem ajudar a começarmos.
 
@@ -81,7 +81,7 @@ Em geral, erros de processos como importadores e exportadores são gravados em u
 
 ### Sinto que minha instalação está demorando muito para carregar os itens... tem como melhorar?
 
-Se sua coleção é pequena e simples, então é bem capaz que há algum problema ocorrendo e pode ser discutido no fórum de suporte. Já se sua base tem milhares de itens, com dezenas de metadados, então as razões para lentidões podem ter relação com o servidor ou com as configurações de busca atuais. Sugerimos uma leitura detalhada [desta página](#/optimization) que vai te guiar por algumas opções em questão de performance.
+Se sua coleção é pequena e simples, então é bem capaz que há algum problema ocorrendo e pode ser discutido no fórum de suporte. Já se sua base tem milhares de itens, com dezenas de metadados, então as razões para lentidões podem ter relação com o servidor ou com as configurações de busca atuais. Sugerimos uma leitura detalhada [desta página](/pt-br/optimization) que vai te guiar por algumas opções em questão de performance.
 
 ---
 

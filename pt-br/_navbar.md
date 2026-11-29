@@ -1,6 +1,6 @@
 - [Site oficial](https://tainacan.org ":ignore")
 - [Fórum da comunidade](https://tainacan.discourse.group ":ignore")
 - Idiomas
-  - [Inglês](#/README?id=tainacan-wiki)
-  - [Português Brasileiro](#/pt-br/README?id=wiki-do-tainacan)
-  - [Espanhol Mexicano](#/es-mx/README?id=wiki-de-tainacan)
+  - [Inglês](/README#tainacan-wiki)
+  - [Português Brasileiro](/pt-br/README#wiki-do-tainacan)
+  - [Espanhol Mexicano](/es-mx/README#wiki-de-tainacan)

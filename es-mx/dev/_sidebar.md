@@ -1,4 +1,4 @@
-- [:arrow_left: Volver a la Wiki](es-mx/?id=wiki-do-tainacan 'Ir a la página de inicio de la Wiki de Tainacan')
+- [:arrow_left: Volver a la Wiki](/es-mx/README#wiki-de-tainacan 'Ir a la página de inicio de la Wiki de Tainacan')
 - [Documentación para desarrolladores](es-mx/dev/ 'Documentación para desarrolladores para el plugin Tainacan - Tainacan Wiki')
 
 - Fundamentos del desarrollo

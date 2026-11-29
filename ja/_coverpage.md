@@ -10,7 +10,7 @@
 - 強力なAPIを通じてデータを利用
 - Gutenbergブロックを使ってコンテンツを一般公開
 
-[日本語Wiki](#/ja/README?id=tainacan-wiki)
-[Wiki in English](#/README?id=tainacan-wiki)
-[Wiki em Português](#/pt-br/README?id=wiki-do-tainacan)
-[Wiki en Español](#/es-mx/README?id=wiki-de-tainacan)
+[日本語Wiki](/ja/README#tainacan-wiki)
+[Wiki in English](/README#tainacan-wiki)
+[Wiki em Português](/pt-br/README#wiki-do-tainacan)
+[Wiki en Español](/es-mx/README#wiki-de-tainacan)
