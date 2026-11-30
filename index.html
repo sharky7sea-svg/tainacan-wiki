@@ -465,6 +465,7 @@
             return originalImageRenderer.apply(this, arguments);
           };
         }
+        marked.setOptions({ renderer: renderer });
         return marked;
       },
       name: 'Tainacan Wiki',
@@ -535,7 +536,8 @@
       },
       toc: {
         scope: '.markdown-section',
-        headings: 'h2, h3, h4, h5, h6',
+        // docsify-toc@1 needs the leading h1 when a page starts with an h3.
+        headings: 'h1, h2, h3, h4, h5, h6',
         title:  '',
       },
       skipLink: {
@@ -622,7 +624,11 @@
                   if (!response.ok) {
                     throw new Error('HTTP ' + response.status + ' loading ' + file);
                   }
-                  return response.text();
+                  return response.text().then(function(markdown) {
+                    // Shared footer images belong to the wiki, not the current route.
+                    var assetsBaseUrl = new URL('_assets/', new URL('.', window.location.href)).href;
+                    return markdown.replace(/(!\[[^\]]*\]\()\/_assets\//g, '$1' + assetsBaseUrl);
+                  });
                 });
               }
               return localizedFooterCache[file];
