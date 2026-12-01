@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "language": "ja",
-  "batch": 16,
+  "batch": 23,
   "source_repository": "https://github.com/tainacan/tainacan",
   "source_branch": "develop",
   "source_commit": "dc6a670dc75d0b23a65a2ee5e98b8048073d1599",
@@ -178,6 +178,206 @@
       "source_git_blob": "5065f7758369116da67f13a300a3b0a540ed41e3",
       "source_sha256": "797cb97c11e79c08aa05278b98d08a2ca739c9542b4ff84638c603dc6c2eec2c",
       "translated_in_batch": 16
+    },
+    {
+      "source_path": "docs/exporting-and-exposing.md",
+      "target_path": "ja/dev/exporting-and-exposing.md",
+      "source_git_blob": "f5ddedb71c7169b32a249cb5cf7368cda8e46ae5",
+      "source_sha256": "0affd1b3583dc1ce41d6bcff79e29b185b7bcf42dbdbe7c669fd65d9d44f6b13",
+      "translated_in_batch": 17
+    },
+    {
+      "source_path": "docs/mapping-standards.md",
+      "target_path": "ja/dev/mapping-standards.md",
+      "source_git_blob": "e51bc44968ab5de7462d975dd1f295401532e839",
+      "source_sha256": "340a64f861e6b8f1fe6b1053ef679b6606f5f471ef237f7e12972ffb93c11338",
+      "translated_in_batch": 17
+    },
+    {
+      "source_path": "docs/exposers.md",
+      "target_path": "ja/dev/exposers.md",
+      "source_git_blob": "205b2833d451d047452a5c507af4c44cd0bc6c3a",
+      "source_sha256": "61d4ba205ab1d790691d2a7ca59525541c6f21d057b9c728d05fbc27fb707db8",
+      "translated_in_batch": 17
+    },
+    {
+      "source_path": "docs/exporter-flow.md",
+      "target_path": "ja/dev/exporter-flow.md",
+      "source_git_blob": "ffe26e2676dbcabae6e5208f7be6513c1a8a523d",
+      "source_sha256": "63bc2f4259a05ed6b40f7caf663415db38eb4f66f3b542c8c0e17ee66ed8cf96",
+      "translated_in_batch": 18
+    },
+    {
+      "source_path": "docs/importer-flow.md",
+      "target_path": "ja/dev/importer-flow.md",
+      "source_git_blob": "bae12dd25b6b8e82079487269c7761dbf67a4b4a",
+      "source_sha256": "14461dfafa51320f92ff19c35ea806f8bbb60af1c638c91c6e19f0dd8a6e7291",
+      "translated_in_batch": 18
+    },
+    {
+      "source_path": "docs/csv-importer.md",
+      "target_path": "ja/dev/csv-importer.md",
+      "source_git_blob": "e231563017d9f825bf554bfc8fc7134b022b1a20",
+      "source_sha256": "d145487bf780194725ca1e67d6e9575b9c8354fc5f67603a61f1c4d44b8f0575",
+      "translated_in_batch": 18
+    },
+    {
+      "source_path": "docs/vocabulary-importer.md",
+      "target_path": "ja/dev/vocabulary-importer.md",
+      "source_git_blob": "ab6f6b7ab85aa1d3d507c9720c33c51fbbed2d03",
+      "source_sha256": "1af8506d8f240b899276d32fbc66a56340105557f453cdb07a2bd23dad6053a1",
+      "translated_in_batch": 18
+    },
+    {
+      "source_path": "docs/creating-compatible-themes.md",
+      "target_path": "ja/dev/creating-compatible-themes.md",
+      "source_git_blob": "205eb52c50c7d22eb576b8348c927eae43a0e929",
+      "source_sha256": "206cc576deba83a752d60a7ad2d0edf42b9dc40ce63c93b8b25bfab46d312760",
+      "translated_in_batch": 19
+    },
+    {
+      "source_path": "docs/custom-templates.md",
+      "target_path": "ja/dev/custom-templates.md",
+      "source_git_blob": "b72455439e83ba6a1539cfbe8933b444876b6cdf",
+      "source_sha256": "42fbf93a560e46c6b700725ead392d7ea625f70d387cdfba399bd3b6f6924af1",
+      "translated_in_batch": 19
+    },
+    {
+      "source_path": "docs/customizing-the-items-list.md",
+      "target_path": "ja/dev/customizing-the-items-list.md",
+      "source_git_blob": "99e964b64e786de3533bb3799f8e651b0c27a79a",
+      "source_sha256": "8c84ebb8ea9ff66edb7a41366ad3d89d1da3b55c8a0c7de385b4bb289ea7c464",
+      "translated_in_batch": 19
+    },
+    {
+      "source_path": "docs/extra-view-modes.md",
+      "target_path": "ja/dev/extra-view-modes.md",
+      "source_git_blob": "ccdf136e5db07f4e14e056be676fdf2bd9b9b874",
+      "source_sha256": "e3bef5bbf50a6bcd5b05e105eb9c0abb07ce5f236f00fce4792096b06d52accc",
+      "translated_in_batch": 19
+    },
+    {
+      "source_path": "docs/the-vue-items-list-component.md",
+      "target_path": "ja/dev/the-vue-items-list-component.md",
+      "source_git_blob": "a7121b6f39096ac181743e49db16eea73069ac84",
+      "source_sha256": "a524e7208f766296374f75658042e22b35f47ba009c76297a82648ec81e65bdf",
+      "translated_in_batch": 20
+    },
+    {
+      "source_path": "docs/template-tags.md",
+      "target_path": "ja/dev/template-tags.md",
+      "source_git_blob": "8c7eaa6647388517ecca305391ca01ba889b4936",
+      "source_sha256": "7a9f6c2c7baeb1ca1c4b0512489fe53242502e623e1685215516826ae8883759",
+      "translated_in_batch": 20,
+      "content_status": "upstream_work_in_progress"
+    },
+    {
+      "source_path": "docs/react-selection-modules.md",
+      "target_path": "ja/dev/react-selection-modules.md",
+      "source_git_blob": "c1093f6ce70698f55e73d72531090629a530d944",
+      "source_sha256": "8736490de709f86328b8e7520e0d27298e4c67215ab014177af45b2512adb6e9",
+      "translated_in_batch": 20
+    },
+    {
+      "source_path": "docs/roles-capabilities.md",
+      "target_path": "ja/dev/roles-capabilities.md",
+      "source_git_blob": "3760c9d9c2b36e54d5989a2c99d3dc3c2b41984d",
+      "source_sha256": "23ebea141f3c00835c76530e37c50f2ac733d61efc8464b28e03a346efd26a2a",
+      "translated_in_batch": 21,
+      "prose_markup_corrections": [
+        {
+          "from": "*(list extracted from `src/classes/class-tainacan-roles.php)*",
+          "to": "*(list extracted from `src/classes/class-tainacan-roles.php`)*",
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "source_path": "docs/permissions.md",
+      "target_path": "ja/dev/permissions.md",
+      "source_git_blob": "69c4c2158a6a1b972e15462fccd24d8b5022883e",
+      "source_sha256": "97ed80eac8d3b2c613b8880207b7d9908e082fc3395d1f51d6e8094f4502c9a7",
+      "translated_in_batch": 21,
+      "content_status": "historical"
+    },
+    {
+      "source_path": "docs/private-files.md",
+      "target_path": "ja/dev/private-files.md",
+      "source_git_blob": "045ea799e492350059a3f235b5b1666885afacbe",
+      "source_sha256": "e5f3a02820b016a6aef09afa040e5bfe27f81e53a7a50c5df68bf32e9b675a5c",
+      "translated_in_batch": 21
+    },
+    {
+      "source_path": "docs/rich-text-editor.md",
+      "target_path": "ja/dev/rich-text-editor.md",
+      "source_git_blob": "a5b871f004e35c816d2343efff3822157117eeb4",
+      "source_sha256": "0589681c99d06738d5e03760e1beda83fff37f938ef167e7626bc466f96acd98",
+      "translated_in_batch": 22
+    },
+    {
+      "source_path": "docs/faceted-search.md",
+      "target_path": "ja/dev/faceted-search.md",
+      "source_git_blob": "678e167822f8868bdff8ff66288aa2513b508871",
+      "source_sha256": "8762da479f2cb3fc5924f8964f155c7f1b69a9f085adcc3a734c6d62fd4a46f1",
+      "translated_in_batch": 22
+    },
+    {
+      "source_path": "docs/search-engine.md",
+      "target_path": "ja/dev/search-engine.md",
+      "source_git_blob": "d7df7a32a3f0b2905dffaced77ab3b44da271055",
+      "source_sha256": "e1fcf71489a2f90661ed911240bbad639d2783c3b69cfd4a192874f851832fb2",
+      "translated_in_batch": 22
+    },
+    {
+      "source_path": "docs/search-relevance.md",
+      "target_path": "ja/dev/search-relevance.md",
+      "source_git_blob": "77ebce9cfab0a393db538b6fb602982280647720",
+      "source_sha256": "951d08267c26e21bd0b2cd8931ece0b7829e4342b87260e2cf3e6f8651c384ec",
+      "translated_in_batch": 22
+    },
+    {
+      "source_path": "docs/garbage-collector.md",
+      "target_path": "ja/dev/garbage-collector.md",
+      "source_git_blob": "bd1d94fb62b363264470d08cde2d3d39d4f1264e",
+      "source_sha256": "f3cff355f986bbdfba5a4d2ccf7707037c54d06c992f846f81cafce045662ea8",
+      "translated_in_batch": 22
+    },
+    {
+      "source_path": "docs/actions.md",
+      "target_path": "ja/dev/actions.md",
+      "source_git_blob": "7f7c25b86c4da3d84ac159a545cd4db1c89793a9",
+      "source_sha256": "8a11e8e94e97d0ce852675b181e18356726cc229efbbaab8227c750495410484",
+      "translated_in_batch": 23
+    },
+    {
+      "source_path": "docs/filters.md",
+      "target_path": "ja/dev/filters.md",
+      "source_git_blob": "cdd0c1bf48789dd2766984a095ae6394636e00bb",
+      "source_sha256": "0921800ff94fffa2ff895aa5401f2195a98fe1209d2cbd88dd632611fff6d7d8",
+      "translated_in_batch": 23
+    },
+    {
+      "source_path": "docs/release.md",
+      "target_path": "ja/dev/release.md",
+      "source_git_blob": "57fd6264afc7df25a498e40e51215dd481853cd5",
+      "source_sha256": "55fd25027ce57b410609e1e0ce9410a83714d09bc1c72ba73fcaba0f5257f6c4",
+      "translated_in_batch": 23,
+      "content_status": "upstream_work_in_progress",
+      "link_corrections": [
+        {
+          "from": "tests-script",
+          "to": "/ja/release-testing.md",
+          "reason": "Existing Japanese release-test guide replaces the unresolved upstream route."
+        }
+      ]
+    },
+    {
+      "source_path": "docs/customizing-the-items-list-old.md",
+      "target_path": "ja/dev/customizing-the-items-list-old.md",
+      "source_git_blob": "2cdd83e971cbbd1d3fbd1bfbb575ad84980a6273",
+      "source_sha256": "906e14c63cc778e631dc3497334577f370ad56e98fb52980f54054cde7fb922b",
+      "translated_in_batch": 23,
+      "content_status": "historical"
     }
   ],
   "navigation_sources": [
@@ -188,34 +388,7 @@
       "source_sha256": "dcb674b2af6835de0c272385f3e4dbfa553e8ba62de52d9dd55ae152222b3f4d"
     }
   ],
-  "pending_files": [
-    "actions.md",
-    "creating-compatible-themes.md",
-    "csv-importer.md",
-    "custom-templates.md",
-    "customizing-the-items-list-old.md",
-    "customizing-the-items-list.md",
-    "exporter-flow.md",
-    "exporting-and-exposing.md",
-    "exposers.md",
-    "extra-view-modes.md",
-    "faceted-search.md",
-    "filters.md",
-    "garbage-collector.md",
-    "importer-flow.md",
-    "mapping-standards.md",
-    "permissions.md",
-    "private-files.md",
-    "react-selection-modules.md",
-    "release.md",
-    "rich-text-editor.md",
-    "roles-capabilities.md",
-    "search-engine.md",
-    "search-relevance.md",
-    "template-tags.md",
-    "the-vue-items-list-component.md",
-    "vocabulary-importer.md"
-  ],
+  "pending_files": [],
   "notes": [
     "Fenced code blocks, including comments and Mermaid labels, are preserved verbatim.",
     "Japanese internal links point to /ja/dev/; untranslated guides and generated code references use /dev/ and are labeled as English.",
@@ -225,13 +398,33 @@
     "CONTRIBUTING.md starts at h2 upstream. Its Japanese headings are promoted one level with their relative hierarchy preserved because the current TOC plugin otherwise leaves the previous page contents visible.",
     "Batch 15 uses three unchanged original screenshots via immutable URLs at the pinned source commit; original size/class directives are retained.",
     "Batch 16 translates two complete guides and one upstream TODO placeholder. Links to the latter are labeled as upstream unwritten.",
-    "Two Vue official-site URLs missing a scheme were corrected to https://vuejs.org/. Stray punctuation around prose links was cleaned without changing code examples."
+    "Two Vue official-site URLs missing a scheme were corrected to https://vuejs.org/. Stray punctuation around prose links was cleaned without changing code examples.",
+    "Batch 17 translates exporting/exposing, mapping standards and exposer development. All fenced and indented code examples are preserved verbatim.",
+    "The exporting-and-exposing source describes CSV in its final example but uses exposer=xml in the URL. That upstream inconsistency is retained without changing the example or asserting its current behavior. Documentation examples have not been executed.",
+    "Batch 18 fully translates the exporter/importer flow and CSV/vocabulary importer articles. The flow articles are marked as work in progress upstream; their TODOs, incomplete examples and unimplemented ZIP note are retained. Code examples are not executed.",
+    "The vocabulary importer uses the unchanged original spreadsheet image at the pinned commit. Japanese navigation adds CSV and vocabulary importer links beneath the importer flow entry.",
+    "Batch 19 fully translates compatible themes, custom templates, items-list customization and extra view modes. All fenced code, including four CSS examples nested in an ordered list, is preserved verbatim.",
+    "Local article/heading links are localized; the three faceted-search examples reuse existing original pt-br images through the existing shared-image resolver. Plugin screenshots and sample child-theme ZIP point to the pinned source commit.",
+    "Four empty source links in the advanced CSS examples are rendered as explicit upstream-link-unset notices rather than guessed targets. The source table empty trailing cells and stray heading punctuation are cleaned without changing technical identifiers or defaults.",
+    "Five new plugin screenshots and the sample ZIP were verified byte-for-byte by Git blob and SHA-256. The large custom-templates GIF has pinned directory metadata verification only. No sample code, child theme, dependency installation or build script was executed.",
+    "Batches 20-23 fully translate all 15 remaining source Markdown files. The 49-file source inventory is complete, including the original filter-type TODO, work-in-progress template-tags/release pages and two historical guides. Generated PHP code-reference pages and external API specifications remain English.",
+    "All new fenced code and generated hook reference code spans, including multiline arrays, are preserved verbatim. Hook prose, table labels and parameter descriptions are translated; hook names, identifiers and original source URLs are retained.",
+    "Closed two missing inline-code delimiters in roles-capabilities source attributions. The historical permissions page explicitly explains the inconsistent upstream version-reference sentence. Six empty source links in the Vue/legacy customization pages are explicit upstream-link-unset notices.",
+    "The release page links to the existing Japanese release-testing guide instead of the unresolved tests-script route. Release commands are documentation only and were not executed. Three additional unchanged screenshots were verified against pinned Git blobs/SHA-256.",
+    "Final verification fetched the previously unavailable large GIF through its immutable public raw URL, verified its complete bytes/Git blob/SHA-256, and read all 180 frames. This resolves the earlier binary-identity limitation; rendered browser verification still requires access to an authorized verification window."
   ],
   "batches_completed": [
     13,
     14,
     15,
-    16
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
   ],
   "source_assets": [
     {
@@ -257,9 +450,120 @@
       "source_git_blob": "fa990258d84841c40371f4c359f904f8578c16d4",
       "source_bytes": 89065,
       "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/creating-tainacan-admin-pages.png"
+    },
+    {
+      "source_path": "docs/_assets/images/vocabulary-importer-sample.png",
+      "source_git_blob": "e805219d2bc30089f02ecee5360f2ddf119a0ead",
+      "source_bytes": 26079,
+      "source_sha256": "b18019f4aed1c72a06920f25114eb6e4f3cab20abf28630e77a14b7b4612b06b",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/vocabulary-importer-sample.png"
+    },
+    {
+      "source_path": "docs/_assets/images/creating-compatible-themes.png",
+      "source_git_blob": "efc32a74d7e7e1b4818f971b205f33e4cf7ca5cf",
+      "source_bytes": 430825,
+      "source_sha256": "e7ac503afc5be77d5fdacb347e0d191e1dc3a2b9d90dbdf4a68118bc9e5d0951",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/creating-compatible-themes.png"
+    },
+    {
+      "source_path": "docs/_assets/images/creating-compatible-themes-2.png",
+      "source_git_blob": "b211c88cc0eaebd8a53ec1f12fa3cdeeee762cc6",
+      "source_bytes": 353001,
+      "source_sha256": "e829c0994f77e176f6bd5ae82c58d643c3b447d335e64f23cfa5218c19be54f6",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/creating-compatible-themes-2.png"
+    },
+    {
+      "source_path": "docs/_assets/images/the-vue-items-list-component-1-new.png",
+      "source_git_blob": "87e827f3b9c4af006348060dea82ae6fa4068670",
+      "source_bytes": 495092,
+      "source_sha256": "6331e191b6bf5fb7451cecbd54e9d89ad877b7dbe14dfdaf785634fac4aae5d3",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/the-vue-items-list-component-1-new.png"
+    },
+    {
+      "source_path": "docs/_assets/images/Example_of_an_Extra_View_Mode.jpeg",
+      "source_git_blob": "b5bc123f7257c04ddfcd592292408f490c1cb797",
+      "source_bytes": 327070,
+      "source_sha256": "e835ed1778d33d2dc12071f4ebc9c54aca7ebde47d6d254e96c4501b40a792cc",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/Example_of_an_Extra_View_Mode.jpeg"
+    },
+    {
+      "source_path": "docs/_assets/images/Enabled_Metadata_Dropdown.png",
+      "source_git_blob": "dde9dadeb54bbb963cf922176626c8239ce71bb1",
+      "source_bytes": 44873,
+      "source_sha256": "2f878b4759b79acf4241400abeafee7e5f149b5e46a28def9fb57908a00a42da",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/Enabled_Metadata_Dropdown.png"
+    },
+    {
+      "source_path": "docs/_assets/some-theme-child.zip",
+      "source_git_blob": "ba33f18f7d8c70968e950eb4be010f832cb2e8a8",
+      "source_bytes": 124549,
+      "source_sha256": "bea1bc3a7e67621fe8b16c336e19b03f6c75557b2e32ff027b3248bb5dea10b4",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/some-theme-child.zip"
+    },
+    {
+      "source_path": "docs/_assets/images/custom-templates-1.gif",
+      "source_git_blob": "9b8afc80d48237e2c5930e9b9f06794aca2f562f",
+      "source_bytes": 6340467,
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/custom-templates-1.gif",
+      "content_verification": "downloaded_and_hashed",
+      "verification_note": "Final verification on 2026-12-01: immutable raw URL returned HTTP 200; all 6,340,467 bytes matched the pinned Git blob and SHA-256. System.Drawing opened the GIF and selected all 180 frames (683x384). Interactive browser playback remains unverified.",
+      "source_sha256": "4795802045aabf50424338cdbbf0b87e4bf6c339635e328b24fbcbee6b0cbdf6"
+    },
+    {
+      "source_path": "docs/_assets/images/the-vue-items-list-component-1.png",
+      "source_git_blob": "c018f07ad3960ad98f257203713109b46181001e",
+      "source_bytes": 659482,
+      "source_sha256": "fe97e14a9c3b8916ef223ef9eb4bd696a3702daf4ceee58aab9cdea782de779e",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/the-vue-items-list-component-1.png"
+    },
+    {
+      "source_path": "docs/_assets/images/the-vue-items-list-component-2.png",
+      "source_git_blob": "25611dedfb0b367f435233fc498a5470161edc9f",
+      "source_bytes": 166247,
+      "source_sha256": "24243d15110dc7a30be54d131e96ef3565394a6f8d788f14da6e050d5cc2a12f",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/the-vue-items-list-component-2.png"
+    },
+    {
+      "source_path": "docs/_assets/images/the-vue-items-list-component-3.png",
+      "source_git_blob": "bf3fb0b1c80682f5f44e70767a6fb660d365efe3",
+      "source_bytes": 695872,
+      "source_sha256": "fa84235225c09f16b59f7c721f025bb645955cb62829c3ca183df26daea45055",
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/the-vue-items-list-component-3.png"
     }
   ],
   "upstream_placeholders": [
     "creating-filters-type.md"
+  ],
+  "shared_assets": [
+    {
+      "source_repository": "https://github.com/tainacan/tainacan-wiki",
+      "source_commit": "c27c90d926afc70043482132a2656dcb4655ae7a",
+      "source_path": "pt-br/_assets/images/blocks-faceted-search-2.jpg",
+      "local_path": "pt-br/_assets/images/blocks-faceted-search-2.jpg",
+      "source_git_blob": "6f515fca828371c927f8f533ec16e33fa0fe1258",
+      "source_bytes": 362759,
+      "source_sha256": "5dcdbbe129942815257cda00cdcc8ed0d82169be42499c5cf4b17458df2961bc",
+      "markdown_reference": "/_assets/images/blocks-faceted-search-2.jpg"
+    },
+    {
+      "source_repository": "https://github.com/tainacan/tainacan-wiki",
+      "source_commit": "c27c90d926afc70043482132a2656dcb4655ae7a",
+      "source_path": "pt-br/_assets/images/blocks-faceted-search-3.jpg",
+      "local_path": "pt-br/_assets/images/blocks-faceted-search-3.jpg",
+      "source_git_blob": "b4a6e0a46a48857b10e517ce1c03047a8ad0ada8",
+      "source_bytes": 255318,
+      "source_sha256": "958015b0449f4e952fd1b736b01b73933eeaf21bea091d24e50c82bd0cd731bc",
+      "markdown_reference": "/_assets/images/blocks-faceted-search-3.jpg"
+    },
+    {
+      "source_repository": "https://github.com/tainacan/tainacan-wiki",
+      "source_commit": "c27c90d926afc70043482132a2656dcb4655ae7a",
+      "source_path": "pt-br/_assets/images/blocks-faceted-search-4.jpg",
+      "local_path": "pt-br/_assets/images/blocks-faceted-search-4.jpg",
+      "source_git_blob": "fcaafd325591c32e83ff94521658d0d52607b1c1",
+      "source_bytes": 358163,
+      "source_sha256": "cc81329b178ec441ed7ceb2fee8f2601291bb47343b5f0f6f204bcffd68c37fe",
+      "markdown_reference": "/_assets/images/blocks-faceted-search-4.jpg"
+    }
   ]
 }

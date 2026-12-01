@@ -4,7 +4,7 @@ Tainacanの機能を拡張するプラグインを作る際には、管理画面
 
 * 位置情報の[新しいメタデータタイプ](/ja/dev/creating-metadata-type.md)を作るために、[地図コンポーネント](https://github.com/vue-leaflet/Vue2Leaflet ':ignore')が必要になる場合。
 * 色に基づく[新しいフィルタータイプ（原文未執筆）](/ja/dev/creating-filters-type.md)を登録したり、コレクションの設定を充実させるフォームフックを追加したりするために、[色選択コンポーネント](https://github.com/xiaokaike/vue-color ':ignore')を使いたい場合。
-* 新しい全画面の[追加表示モード（英語）](/dev/extra-view-modes.md)を作るために、[見栄えのよいギャラリーコンポーネント](https://github.com/KitchenStories/vue-gallery-slideshow ':ignore')を使いたい場合。
+* 新しい全画面の[追加表示モード](/ja/dev/extra-view-modes.md)を作るために、[見栄えのよいギャラリーコンポーネント](https://github.com/KitchenStories/vue-gallery-slideshow ':ignore')を使いたい場合。
 
 ここでは、次の点を詳しく見ていきます。
 
@@ -14,7 +14,7 @@ Tainacanの機能を拡張するプラグインを作る際には、管理画面
 
 ## グローバルコンポーネントの登録
 
-Vue.JSコードのグローバルコンポーネントは、すべて`/src/views/admin/js/main.js`（管理画面用）、または`/src/views/theme-search/theme-main.js`（[アイテム一覧（英語）](/dev/the-vue-items-list-component.md)を描画するバンドル用）で登録しています。通常、これらのファイルには3つの部分があります。
+Vue.JSコードのグローバルコンポーネントは、すべて`/src/views/admin/js/main.js`（管理画面用）、または`/src/views/theme-search/theme-main.js`（[アイテム一覧](/ja/dev/the-vue-items-list-component.md)を描画するバンドル用）で登録しています。通常、これらのファイルには3つの部分があります。
 
 1. `import VueMasonry from 'vue-masonry-css';`や`import FilterNumeric from '../../admin/components/filter-types/numeric/Numeric.vue';`のように、プラグインのバンドルからライブラリを読み込むインポート。
 2. `Vue.use(VueMasonry);`や`Vue.component('tainacan-filter-numeric', FilterNumeric);`のように、グローバルなVueインスタンスへコンポーネントやプラグインを登録する部分。
@@ -173,4 +173,4 @@ VueコンポーネントをTainacanプラグインと同じインスタンスに
 
 * [新しいメタデータタイプの作成](/ja/dev/creating-metadata-type.md)
 * [新しいフィルタータイプの作成（原文未執筆）](/ja/dev/creating-filters-type.md)
-* [追加の表示モードの作成（英語）](/dev/extra-view-modes.md)
+* [追加の表示モードの作成](/ja/dev/extra-view-modes.md)

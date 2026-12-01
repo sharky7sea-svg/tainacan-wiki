@@ -145,7 +145,7 @@ if ( $collection instanceof \Tainacan\Entities\Collection && $collection->can_ed
 }
 ```
 
-権限名とロールの対応は、[ロールと権限（英語）](/dev/roles-capabilities.md)で説明しています。
+権限名とロールの対応は、[ロールと権限](/ja/dev/roles-capabilities.md)で説明しています。
 
 ## 検証
 

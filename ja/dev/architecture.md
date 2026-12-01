@@ -148,7 +148,7 @@ Tainacanには、データのインポートとエクスポートのための柔
 | エクスポーター | バックグラウンドでダウンロード用のファイルを作成します。ファイルには、コレクション独自のメタデータ、または規格にマッピングしたメタデータを使用できます。 |
 | OAI-PMH | 固定のマッパーを使うエクスポーザーです。`Tainacan\Exposers\OAI_PMH`は、Dublin Coreのみを受け付けます。 |
 
-[エクスポートと公開（英語）](/dev/exporting-and-exposing.md)、[マッピング規格（英語）](/dev/mapping-standards.md)、[エクスポーザー（英語）](/dev/exposers.md)を参照してください。
+[エクスポートと公開](/ja/dev/exporting-and-exposing.md)、[マッピング規格](/ja/dev/mapping-standards.md)、[エクスポーザー](/ja/dev/exposers.md)を参照してください。
 
 ### 5.2 インポート
 
