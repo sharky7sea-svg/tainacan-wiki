@@ -55,6 +55,8 @@
 - Chrome checks: Japanese developer navigation and all three new route labels; search-result title click to metadata registration with heading scrolling and PHP code; subdirectory Vue article and Japanese links; filter TODO/unwritten notice; Japanese footer and both logos. The previously recorded search-excerpt scrolling caveat remains unresolved.
 - No runtime changes: `index.html`, `ja/README.md`, `ja/_sidebar.md`, and `ja/dev/_navbar.md` match Batch 15 byte for byte. No documentation-example execution or exhaustive external Network/Console/browser sweep.
 - Cumulative package: `.temp/tainacan-wiki-deploy-batch16.zip`, 29 site files including Batches 13–16; expanded copy `.temp/tainacan-wiki-deploy-batch16/`; instructions and report in `.temp/batch16/`. All 29 ZIP entry SHA-256 hashes matched `package-manifest.json`; ZIP SHA-256: `DD67AFC30B1CD8392518FEE94C490E4A74279F443BDF93330BAF3706AA2FD4CB`. Preview session `6499`, ports 8799 (root) and 8798 (strict subdirectory).
+- Final staged diff review reported 62 trailing-whitespace notices, all inside original fenced code examples; retained them to preserve exact source code. Earlier unstaged diff checks did not cover then-untracked ja/dev files. No prose whitespace errors.
+- Translation checkpoint commit: `42bf819` (30 files); final remote push is verified in the accompanying completion message.
 - User explicitly requested committing and pushing all work so far because the usage limit was approaching. This supersedes the earlier local-only status for Batches 13–16. No Xserver upload requested or performed.
 
 ## Batch 15: admin extension guides (2026-12-01)
