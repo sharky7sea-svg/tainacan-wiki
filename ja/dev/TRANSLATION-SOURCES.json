@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "language": "ja",
+  "batch": 16,
+  "source_repository": "https://github.com/tainacan/tainacan",
+  "source_branch": "develop",
+  "source_commit": "dc6a670dc75d0b23a65a2ee5e98b8048073d1599",
+  "source_commit_date": "2026-11-30T19:09:42Z",
+  "retrieved_date": "2026-12-01",
+  "source_directory": "docs",
+  "translated_files": [
+    {
+      "source_path": "docs/README.md",
+      "target_path": "ja/dev/README.md",
+      "source_git_blob": "08aef9ed2039d5c13f8e4e16e2a376694009e456",
+      "source_sha256": "68fc0fa02d15a1981478dcc7982bd482795ccac68ec88e5b51b755b2e6a21e16",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/setup-local.md",
+      "target_path": "ja/dev/setup-local.md",
+      "source_git_blob": "1e932e47d34031dbfd773df4e75e599c9f399f8a",
+      "source_sha256": "10f790a666424c91de146925744ba2b7d9d5b1dfda63b9e595c99607d103888a",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/key-concepts.md",
+      "target_path": "ja/dev/key-concepts.md",
+      "source_git_blob": "9c496c43b234ce505772bccdd26b4eef346dcb6e",
+      "source_sha256": "4d6999bda6a507084db003958f6c2f681b24d85c41fddf0640475c379a922d82",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/internal-api.md",
+      "target_path": "ja/dev/internal-api.md",
+      "source_git_blob": "dc509cbf9702669c23ac16e79b275386c9e097d1",
+      "source_sha256": "f4ad2ef545e4cf72a057443e4368a5bdf550cc8fcd9f3a992513a38125ccbdd2",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-collections.md",
+      "target_path": "ja/dev/repository-collections.md",
+      "source_git_blob": "71edadcb2a3a70ea5079c8e3ea3210e20a7f09b8",
+      "source_sha256": "2b6c3f8d55fdb7377fc8b91f62fab0c0d7b85be7cfbaced9093f5cec8992669c",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-metadata.md",
+      "target_path": "ja/dev/repository-metadata.md",
+      "source_git_blob": "c42b86bdbbaadac158558b82426c5b89c95c4d2b",
+      "source_sha256": "169dac80decd07d0844c72eddd911af2170c302bf784b6874cfc5afe1d8bcde4",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-items.md",
+      "target_path": "ja/dev/repository-items.md",
+      "source_git_blob": "03a8838693bcf6a260cc59d774a1590cc4bac134",
+      "source_sha256": "afda88331e2e9f9187a46c9e0bc6907bfaa74e6c4623db09f328ff952c29f326",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-item-metadata.md",
+      "target_path": "ja/dev/repository-item-metadata.md",
+      "source_git_blob": "1546c9007ae092b5146021765ad092b53938274d",
+      "source_sha256": "76f7962e84eb5645e9297fb1b4d6f6d5f82a4548a1640e597c4d5ed3da65e138",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-filters.md",
+      "target_path": "ja/dev/repository-filters.md",
+      "source_git_blob": "c3a8720b171f1a02f733bfe16d1bea634139a49e",
+      "source_sha256": "9004445fe606e5764c28de3e30a8c5ae785e679263ca1211180650ca77bcf41c",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-taxonomies.md",
+      "target_path": "ja/dev/repository-taxonomies.md",
+      "source_git_blob": "41333172cf1b0b3663d15a0d7ed13395839fb71e",
+      "source_sha256": "24733388df9c3055511ea375b4cc98b981b1cb8e8d5a386befbef6362d43e6c7",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/repository-terms.md",
+      "target_path": "ja/dev/repository-terms.md",
+      "source_git_blob": "c6954efcaa07beb0f506bbb453bcef75995c2c1d",
+      "source_sha256": "0b03efa5f116ef5010257e864c01a5b2d35c373474dd4e59304ee47b3f592805",
+      "translated_in_batch": 13
+    },
+    {
+      "source_path": "docs/architecture.md",
+      "target_path": "ja/dev/architecture.md",
+      "source_git_blob": "55baa3d8276ff0d4e9560b653c3908e0d4a7ed77",
+      "source_sha256": "99aae92c0390bab2951993d0edac3f4812a5f66619a3c21a54fe73d23f5006db",
+      "translated_in_batch": 14
+    },
+    {
+      "source_path": "docs/plugin-development-guidelines.md",
+      "target_path": "ja/dev/plugin-development-guidelines.md",
+      "source_git_blob": "3a4947b94643326c69c2200de274285085a02eac",
+      "source_sha256": "3dbb6acc24ad25d35b7c8bc4cb6c3f2c7e6080c474cb76b99c4c7a8fd0356b4e",
+      "translated_in_batch": 14
+    },
+    {
+      "source_path": "docs/hooks.md",
+      "target_path": "ja/dev/hooks.md",
+      "source_git_blob": "8c44d241be299dd293be63ffde52b94cf01f04a6",
+      "source_sha256": "99dc2adaf6abdc212507f55963d130522e49e09010f82a13de38eb107cbcda62",
+      "translated_in_batch": 14
+    },
+    {
+      "source_path": "docs/CONTRIBUTING.md",
+      "target_path": "ja/dev/CONTRIBUTING.md",
+      "source_git_blob": "3948efc3660e71923c6bbbbc15bcb3b487a22b34",
+      "source_sha256": "60e25433c2bd727a146c708d83d0cce8790a0151f2bb1b877f85d5da700198e8",
+      "translated_in_batch": 14,
+      "heading_level_offset": -1
+    },
+    {
+      "source_path": "docs/admin-ui-options.md",
+      "target_path": "ja/dev/admin-ui-options.md",
+      "source_git_blob": "120658f7a2544e376eb988c64cbd545c3c3e4d54",
+      "source_sha256": "c86badd59848800191e495167cb569707adcb3aa2ac343bbd9a763939ee6a522",
+      "translated_in_batch": 14
+    },
+    {
+      "source_path": "docs/reloading-the-item-editing-form.md",
+      "target_path": "ja/dev/reloading-the-item-editing-form.md",
+      "source_git_blob": "ce8b518cbf6d52de1eded1c97ef14793f1a6e8bd",
+      "source_sha256": "28d157dc80e08f6d6da4fecd60dd9685b361ca807ea55d81f4136012a823f9dc",
+      "translated_in_batch": 14
+    },
+    {
+      "source_path": "docs/admin-form-hooks.md",
+      "target_path": "ja/dev/admin-form-hooks.md",
+      "source_git_blob": "f4ad2e1a20635197193062f83c14515607fa7841",
+      "source_sha256": "51147b76ce2fd6afc205b9790ed8c449a72d447674e1fdc255b873decbee1f7f",
+      "translated_in_batch": 15
+    },
+    {
+      "source_path": "docs/creating-options-in-the-settings-page.md",
+      "target_path": "ja/dev/creating-options-in-the-settings-page.md",
+      "source_git_blob": "e6687653f1a4db7bc536ede0e5985dd8b59551e5",
+      "source_sha256": "4b9e921f52db104f7e09cac5a0ef1ba5be75d679069c9c1410efba21e9dcda70",
+      "translated_in_batch": 15
+    },
+    {
+      "source_path": "docs/creating-tainacan-admin-pages.md",
+      "target_path": "ja/dev/creating-tainacan-admin-pages.md",
+      "source_git_blob": "227beef59a2f497f7467847f7286dce93d542c55",
+      "source_sha256": "cedf1bf8abd3aeae2f5b70cc4bc4eb446227aac7e741037f6d32a120cd361625",
+      "translated_in_batch": 15
+    },
+    {
+      "source_path": "docs/creating-metadata-type.md",
+      "target_path": "ja/dev/creating-metadata-type.md",
+      "source_git_blob": "ae3a6b3125b4ee87f481f9784fd7f308ce5e64a2",
+      "source_sha256": "164ab138e81a92acd7d3e65f1fd76a010df515a4885cd17153333ed22d3d353f",
+      "translated_in_batch": 16,
+      "link_corrections": [
+        {
+          "from": "vuejs.org/",
+          "to": "https://vuejs.org/",
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "source_path": "docs/creating-filters-type.md",
+      "target_path": "ja/dev/creating-filters-type.md",
+      "source_git_blob": "bfcd6feda442a59c789563b37471c4ef0950e3e5",
+      "source_sha256": "b4674ca2d70f35efae38c1f06bd0281315794eb5f46aa5dee0d95503f005b2cb",
+      "translated_in_batch": 16,
+      "content_status": "upstream_placeholder"
+    },
+    {
+      "source_path": "docs/registering-custom-vue-components.md",
+      "target_path": "ja/dev/registering-custom-vue-components.md",
+      "source_git_blob": "5065f7758369116da67f13a300a3b0a540ed41e3",
+      "source_sha256": "797cb97c11e79c08aa05278b98d08a2ca739c9542b4ff84638c603dc6c2eec2c",
+      "translated_in_batch": 16
+    }
+  ],
+  "navigation_sources": [
+    {
+      "source_path": "docs/_sidebar.md",
+      "target_path": "ja/dev/_sidebar.md",
+      "source_git_blob": "d20e0ecaef406b4eb1a05af9b2c794644b9db3d0",
+      "source_sha256": "dcb674b2af6835de0c272385f3e4dbfa553e8ba62de52d9dd55ae152222b3f4d"
+    }
+  ],
+  "pending_files": [
+    "actions.md",
+    "creating-compatible-themes.md",
+    "csv-importer.md",
+    "custom-templates.md",
+    "customizing-the-items-list-old.md",
+    "customizing-the-items-list.md",
+    "exporter-flow.md",
+    "exporting-and-exposing.md",
+    "exposers.md",
+    "extra-view-modes.md",
+    "faceted-search.md",
+    "filters.md",
+    "garbage-collector.md",
+    "importer-flow.md",
+    "mapping-standards.md",
+    "permissions.md",
+    "private-files.md",
+    "react-selection-modules.md",
+    "release.md",
+    "rich-text-editor.md",
+    "roles-capabilities.md",
+    "search-engine.md",
+    "search-relevance.md",
+    "template-tags.md",
+    "the-vue-items-list-component.md",
+    "vocabulary-importer.md"
+  ],
+  "notes": [
+    "Fenced code blocks, including comments and Mermaid labels, are preserved verbatim.",
+    "Japanese internal links point to /ja/dev/; untranslated guides and generated code references use /dev/ and are labeled as English.",
+    "The existing English /dev/ alias continues to read develop; the commit above pins the translation source, not that live alias.",
+    "ja/dev/_navbar.md is local navigation; ja/_footer.md is reused by the existing route-aware footer loader.",
+    "The architecture flowchart uses the original image through an immutable raw URL at the pinned source commit.",
+    "CONTRIBUTING.md starts at h2 upstream. Its Japanese headings are promoted one level with their relative hierarchy preserved because the current TOC plugin otherwise leaves the previous page contents visible.",
+    "Batch 15 uses three unchanged original screenshots via immutable URLs at the pinned source commit; original size/class directives are retained.",
+    "Batch 16 translates two complete guides and one upstream TODO placeholder. Links to the latter are labeled as upstream unwritten.",
+    "Two Vue official-site URLs missing a scheme were corrected to https://vuejs.org/. Stray punctuation around prose links was cleaned without changing code examples."
+  ],
+  "batches_completed": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "source_assets": [
+    {
+      "source_path": "docs/_assets/images/initialization_routing_front.png",
+      "source_git_blob": "4eee03ccd68ccf66075cd2c3b4962f8a9d79c05e",
+      "source_bytes": 59498,
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/initialization_routing_front.png"
+    },
+    {
+      "source_path": "docs/_assets/images/admin-form-hooks-1.png",
+      "source_git_blob": "42e5918209ac2040b9fdcb236e6fc5289b1a59cf",
+      "source_bytes": 109796,
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/admin-form-hooks-1.png"
+    },
+    {
+      "source_path": "docs/_assets/images/creating-options-in-the-settings-page.png",
+      "source_git_blob": "ab0f5151cd668324f77aa7c8599d970b4d91aa20",
+      "source_bytes": 163957,
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/creating-options-in-the-settings-page.png"
+    },
+    {
+      "source_path": "docs/_assets/images/creating-tainacan-admin-pages.png",
+      "source_git_blob": "fa990258d84841c40371f4c359f904f8578c16d4",
+      "source_bytes": 89065,
+      "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/creating-tainacan-admin-pages.png"
+    }
+  ],
+  "upstream_placeholders": [
+    "creating-filters-type.md"
+  ]
+}

@@ -422,6 +422,16 @@
     }
 
     function getTainacanExternalDocEditUrl(route) {
+      // Japanese developer docs are maintained in the wiki translation branch.
+      if (route && /^\/ja\/dev(?:\/|$)/.test(route.path || '')) {
+        var japaneseDocPath = route.path.replace(/^\/ja\/dev\/?/, '') || 'README.md';
+        if (!/\.md$/.test(japaneseDocPath)) {
+          japaneseDocPath += '.md';
+        }
+        return 'https://github.com/sharky7sea-svg/tainacan-wiki/edit/japanese-translation/ja/dev/'
+          + japaneseDocPath;
+      }
+
       var docPath = getTainacanExternalDocPath(route);
       if (!docPath) {
         return null;

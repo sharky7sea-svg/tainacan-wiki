@@ -1,0 +1,5 @@
+- [公式サイト](https://tainacan.org ":ignore")
+- [コミュニティフォーラム](https://tainacan.discourse.group ":ignore")
+- 言語
+  - [日本語](/ja/dev/)
+  - [English](/dev/)

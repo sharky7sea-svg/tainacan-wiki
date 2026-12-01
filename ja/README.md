@@ -56,12 +56,12 @@
         <div class="panel home-panel">
 <div class="panel-body">
 
-[![開発者](/_assets/images/Para_desenvolvedores.png ":no-zoom")](/dev/)
+[![開発者](/_assets/images/Para_desenvolvedores.png ":no-zoom")](/ja/dev/)
 
 </div>
 <div class="panel-heading">
 
-[開発者](/dev/)
+[開発者](/ja/dev/)
 
 </div>
         </div>
