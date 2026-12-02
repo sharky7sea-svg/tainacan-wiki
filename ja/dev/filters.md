@@ -4918,9 +4918,9 @@ $requestオブジェクトで、リクエストの状況や、ほかの変数を
 
 ## `tainacan-item-metadata-get-multivalue-separator` <!-- {docsify-ignore} -->
 
-*複数値を持つメタデータの値の間に置く、プレーンテキストです。*
+*複数値を持つメタデータをインライン表示するとき、値の間に置くHTMLです。*
 
-HTML表示では、get_multivalue_separator_html()で囲みます。リストの整形では使いません。
+既定では、テーマでスタイルを設定するspan.multivalue-separatorを使います。このフィルターは、そのHTMLを受け取り、HTMLを返します。プレーンテキストには、`tainacan-item-metadata-get-multivalue-separator-as-string`を使います。
 
 
 引数 | 型 | 説明
@@ -4929,6 +4929,23 @@ HTML表示では、get_multivalue_separator_html()で囲みます。リストの
 `$this` |  |
 
 ソース：[class-tainacan-item-metadata-entity.php](https://github.com/tainacan/tainacan/blob/master/src/classes/entities/class-tainacan-item-metadata-entity.php), [120行](https://github.com/tainacan/tainacan/blob/master/src/classes/entities/class-tainacan-item-metadata-entity.php#L120-L140)
+
+---------------------------------
+<br>
+
+## `tainacan-item-metadata-get-multivalue-separator-as-string` <!-- {docsify-ignore} -->
+
+*複数値を持つメタデータの値の間に置く、プレーンテキストです。*
+
+HTMLの区切り文字からタグを取り除いて読み取ります。取り除いた結果に何も残らない場合は、" | "を使います。このフィルターで、その値を置き換えることができ、返された値はそのまま保持されます。
+
+
+引数 | 型 | 説明
+-------- | ---- | -----------
+`$value` |  |
+`$this` |  |
+
+ソース：[class-tainacan-item-metadata-entity.php](https://github.com/tainacan/tainacan/blob/master/src/classes/entities/class-tainacan-item-metadata-entity.php), [157行](https://github.com/tainacan/tainacan/blob/master/src/classes/entities/class-tainacan-item-metadata-entity.php#L157-L170)
 
 ---------------------------------
 <br>

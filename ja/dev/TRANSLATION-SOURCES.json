@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "language": "ja",
-  "batch": 23,
+  "batch": 24,
   "source_repository": "https://github.com/tainacan/tainacan",
   "source_branch": "develop",
-  "source_commit": "dc6a670dc75d0b23a65a2ee5e98b8048073d1599",
-  "source_commit_date": "2026-11-30T19:09:42Z",
-  "retrieved_date": "2026-12-01",
+  "source_commit": "f19e140872bc67c78aa4b06849f185a9fae5577f",
+  "source_commit_date": "2026-12-01T18:28:13Z",
+  "retrieved_date": "2026-12-02",
   "source_directory": "docs",
   "translated_files": [
     {
@@ -310,9 +310,10 @@
     {
       "source_path": "docs/rich-text-editor.md",
       "target_path": "ja/dev/rich-text-editor.md",
-      "source_git_blob": "a5b871f004e35c816d2343efff3822157117eeb4",
-      "source_sha256": "0589681c99d06738d5e03760e1beda83fff37f938ef167e7626bc466f96acd98",
-      "translated_in_batch": 22
+      "source_git_blob": "61ac42a8e049870f9018b4de48ff85517b2ad854",
+      "source_sha256": "85e49eb3b9df8e48eaa097d45997e5acd73ab04cf9dedcde2ae1260fee0877b1",
+      "translated_in_batch": 22,
+      "last_updated_in_batch": 24
     },
     {
       "source_path": "docs/faceted-search.md",
@@ -352,9 +353,10 @@
     {
       "source_path": "docs/filters.md",
       "target_path": "ja/dev/filters.md",
-      "source_git_blob": "cdd0c1bf48789dd2766984a095ae6394636e00bb",
-      "source_sha256": "0921800ff94fffa2ff895aa5401f2195a98fe1209d2cbd88dd632611fff6d7d8",
-      "translated_in_batch": 23
+      "source_git_blob": "0b6747240bac494c387eda76bcb97ba04135c962",
+      "source_sha256": "420cc8b7d4d8ccfb64aa7020ff10af4618ffe502c67e9ef61f0954ceece39347",
+      "translated_in_batch": 23,
+      "last_updated_in_batch": 24
     },
     {
       "source_path": "docs/release.md",
@@ -412,7 +414,9 @@
     "Closed two missing inline-code delimiters in roles-capabilities source attributions. The historical permissions page explicitly explains the inconsistent upstream version-reference sentence. Six empty source links in the Vue/legacy customization pages are explicit upstream-link-unset notices.",
     "The release page links to the existing Japanese release-testing guide instead of the unresolved tests-script route. Release commands are documentation only and were not executed. Three additional unchanged screenshots were verified against pinned Git blobs/SHA-256.",
     "Final verification fetched the previously unavailable large GIF through its immutable public raw URL, verified its complete bytes/Git blob/SHA-256, and read all 180 frames. This resolves the earlier binary-identity limitation; rendered browser verification still requires access to an authorized verification window.",
-    "Browser follow-up on 2026-12-02 completed representative rendered checks in Chrome, including animation playback of the original custom-templates GIF in the local Japanese article. This supersedes the earlier browser-access and GIF-playback limitations; it is not an exhaustive all-page or external-link audit."
+    "Browser follow-up on 2026-12-02 completed representative rendered checks in Chrome, including animation playback of the original custom-templates GIF in the local Japanese article. This supersedes the earlier browser-access and GIF-playback limitations; it is not an exhaustive all-page or external-link audit.",
+    "Batch 24 aligns the translation source with Tainacan 1.5.1: the immutable develop commit above has the same documentation changes as release tag 1.5.1. Only filters.md and rich-text-editor.md changed in the translated inventory; the other 47 pages and source navigation are unchanged according to the complete upstream compare. Both changed source files were downloaded and checked against their Git blobs and SHA-256.",
+    "Original image and sample-archive URLs intentionally retain the earlier immutable asset source commit recorded in retained_asset_source_commit; upstream comparison shows no asset changes. The intentionally English generated Item_Metadata_Entity reference follows the existing live /dev/ alias. Manual server upload is handled by the user."
   ],
   "batches_completed": [
     13,
@@ -425,7 +429,8 @@
     20,
     21,
     22,
-    23
+    23,
+    24
   ],
   "source_assets": [
     {
@@ -565,6 +570,23 @@
       "source_bytes": 358163,
       "source_sha256": "cc81329b178ec441ed7ceb2fee8f2601291bb47343b5f0f6f204bcffd68c37fe",
       "markdown_reference": "/_assets/images/blocks-faceted-search-4.jpg"
+    }
+  ],
+  "source_release": "1.5.1",
+  "retained_asset_source_commit": "dc6a670dc75d0b23a65a2ee5e98b8048073d1599",
+  "source_updates": [
+    {
+      "batch": 24,
+      "date": "2026-12-02",
+      "from_commit": "dc6a670dc75d0b23a65a2ee5e98b8048073d1599",
+      "to_commit": "f19e140872bc67c78aa4b06849f185a9fae5577f",
+      "release": "1.5.1",
+      "updated_files": [
+        "docs/filters.md",
+        "docs/rich-text-editor.md"
+      ],
+      "unchanged_translated_files": 47,
+      "comparison_url": "https://github.com/tainacan/tainacan/compare/dc6a670dc75d0b23a65a2ee5e98b8048073d1599...1.5.1"
     }
   ]
 }
