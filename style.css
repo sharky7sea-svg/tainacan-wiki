@@ -161,6 +161,10 @@ article h1 {
     box-shadow: none !important;
     border-color: #898d8f !important;
 }
+/* Docsify search stops clicks on MARK before the router can scroll to a heading. */
+.search .matching-post a mark {
+    pointer-events: none;
+}
 
 /* Cover page */
 section.cover {

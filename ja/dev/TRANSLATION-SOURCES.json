@@ -411,7 +411,8 @@
     "All new fenced code and generated hook reference code spans, including multiline arrays, are preserved verbatim. Hook prose, table labels and parameter descriptions are translated; hook names, identifiers and original source URLs are retained.",
     "Closed two missing inline-code delimiters in roles-capabilities source attributions. The historical permissions page explicitly explains the inconsistent upstream version-reference sentence. Six empty source links in the Vue/legacy customization pages are explicit upstream-link-unset notices.",
     "The release page links to the existing Japanese release-testing guide instead of the unresolved tests-script route. Release commands are documentation only and were not executed. Three additional unchanged screenshots were verified against pinned Git blobs/SHA-256.",
-    "Final verification fetched the previously unavailable large GIF through its immutable public raw URL, verified its complete bytes/Git blob/SHA-256, and read all 180 frames. This resolves the earlier binary-identity limitation; rendered browser verification still requires access to an authorized verification window."
+    "Final verification fetched the previously unavailable large GIF through its immutable public raw URL, verified its complete bytes/Git blob/SHA-256, and read all 180 frames. This resolves the earlier binary-identity limitation; rendered browser verification still requires access to an authorized verification window.",
+    "Browser follow-up on 2026-12-02 completed representative rendered checks in Chrome, including animation playback of the original custom-templates GIF in the local Japanese article. This supersedes the earlier browser-access and GIF-playback limitations; it is not an exhaustive all-page or external-link audit."
   ],
   "batches_completed": [
     13,
@@ -506,7 +507,7 @@
       "source_bytes": 6340467,
       "url": "https://raw.githubusercontent.com/tainacan/tainacan/dc6a670dc75d0b23a65a2ee5e98b8048073d1599/docs/_assets/images/custom-templates-1.gif",
       "content_verification": "downloaded_and_hashed",
-      "verification_note": "Final verification on 2026-12-01: immutable raw URL returned HTTP 200; all 6,340,467 bytes matched the pinned Git blob and SHA-256. System.Drawing opened the GIF and selected all 180 frames (683x384). Interactive browser playback remains unverified.",
+      "verification_note": "Binary verification on 2026-12-01: immutable raw URL returned HTTP 200; all 6,340,467 bytes matched the pinned Git blob and SHA-256. System.Drawing opened the GIF and selected all 180 frames (683x384). Browser verification on 2026-12-02: Chrome loaded the original external GIF within the local Japanese custom-templates page; successive screenshots showed different animation frames (Caminhos and Cristais).",
       "source_sha256": "4795802045aabf50424338cdbbf0b87e4bf6c339635e328b24fbcbee6b0cbdf6"
     },
     {
